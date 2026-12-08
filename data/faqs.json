@@ -1,0 +1,8 @@
+[
+ {"id":"hours","questions":["What are your business hours?","When are you open?"],"answer":"We're open Monday to Friday, 9am to 6pm.","followup":"We're closed on weekends and public holidays."},
+ {"id":"shipping","questions":["How long does shipping take?","When will my order arrive?","Delivery time"],"answer":"Standard shipping takes 3 to 5 business days.","followup":"Express shipping takes 1 to 2 business days for an extra fee."},
+ {"id":"returns","questions":["What is your return policy?","Can I return an item?"],"answer":"You can return unused items within 30 days.","followup":"Refunds reach your original payment method within 7 business days of us receiving the item."},
+ {"id":"password","questions":["How do I reset my password?","I forgot my password"],"answer":"Click 'Forgot password' on the login page and follow the emailed link.","followup":"If no email arrives, check your spam folder or contact support."},
+ {"id":"payment","questions":["What payment methods do you accept?","Can I pay by card?"],"answer":"We accept credit cards, debit cards and PayPal.","followup":"Payment is taken when you place the order."},
+ {"id":"contact","questions":["How can I contact support?","I want to talk to a human"],"answer":"Email support@example.com and we'll reply within one business day.","followup":"Include your order number so we can help faster."}
+]
